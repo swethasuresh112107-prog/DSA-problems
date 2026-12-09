@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 ## Tree
 |  |
 | ------- |
@@ -37,4 +38,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
+## String
+|  |
+| ------- |
+| [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 <!---LeetCode Topics End-->
