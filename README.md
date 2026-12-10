@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0016-3sum-closest) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 ## String
 |  |
@@ -49,4 +51,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0016-3sum-closest) |
+| [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
