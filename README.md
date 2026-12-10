@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -46,10 +47,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0016-3sum-closest) |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
