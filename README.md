@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Two Pointers
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0283-move-zeroes) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0918-maximum-sum-circular-subarray) |
 ## String
