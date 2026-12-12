@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -99,4 +103,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
