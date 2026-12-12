@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0283-move-zeroes) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0918-maximum-sum-circular-subarray) |
@@ -94,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
