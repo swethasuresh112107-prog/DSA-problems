@@ -1,0 +1,12 @@
+class Solution(object):
+    def missingNumber(self, nums):
+      nums.sort()
+      n=len(nums)
+      if nums[0]!=0:
+        return 0
+      if nums[n-1]!=n:
+       return n
+      for i in range(len(nums)):
+        if nums[i] != i:
+         return i
+        
