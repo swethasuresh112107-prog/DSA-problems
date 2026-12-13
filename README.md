@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0088-merge-sorted-array) |
