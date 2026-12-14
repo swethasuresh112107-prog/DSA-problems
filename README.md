@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0541-reverse-string-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 ## Tree
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0541-reverse-string-ii) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
 ## Sorting
 |  |
