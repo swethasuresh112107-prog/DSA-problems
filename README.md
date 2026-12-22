@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Binary Tree
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0238-product-of-array-except-self) |
 ## Counting
 |  |
@@ -228,4 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0128-longest-consecutive-sequence) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
