@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Two Pointers
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0821-shortest-distance-to-a-character](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0821-shortest-distance-to-a-character) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0383-ransom-note) |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -235,4 +239,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0209-minimum-size-subarray-sum) |
+## Number Theory
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 <!---LeetCode Topics End-->
