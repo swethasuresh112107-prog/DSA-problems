@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0049-group-anagrams) |
 | [0168-excel-sheet-column-title](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0383-ransom-note) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
