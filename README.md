@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0918-maximum-sum-circular-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0977-squares-of-a-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1128-number-of-equivalent-domino-pairs) |
 ## String
 |  |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1018-binary-prefix-divisible-by-5) |
 ## Quicksort
 |  |
 | ------- |
