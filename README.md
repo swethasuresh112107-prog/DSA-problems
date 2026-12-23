@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1128-number-of-equivalent-domino-pairs) |
 ## Two Pointers
 |  |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0268-missing-number) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Prefix Sum
 |  |
@@ -261,4 +263,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
