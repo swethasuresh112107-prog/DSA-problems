@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1018-binary-prefix-divisible-by-5](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3033-modify-the-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/3033-modify-the-matrix) |
 ## String
 |  |
 | ------- |
@@ -274,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1015-smallest-integer-divisible-by-k) |
+## Matrix
+|  |
+| ------- |
+| [3033-modify-the-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/3033-modify-the-matrix) |
 <!---LeetCode Topics End-->
