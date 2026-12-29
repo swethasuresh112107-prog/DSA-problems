@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1128-number-of-equivalent-domino-pairs) |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3033-modify-the-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/3033-modify-the-matrix) |
 ## String
@@ -294,5 +295,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0073-set-matrix-zeroes) |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [3033-modify-the-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/3033-modify-the-matrix) |
 <!---LeetCode Topics End-->
