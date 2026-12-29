@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0088-merge-sorted-array) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0059-spiral-matrix-ii) |
 | [0844-backspace-string-compare](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0844-backspace-string-compare) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Heap (Priority Queue)
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/0073-set-matrix-zeroes) |
 | [3033-modify-the-matrix](https://github.com/swethasuresh112107-prog/DSA-problems/tree/master/3033-modify-the-matrix) |
 <!---LeetCode Topics End-->
